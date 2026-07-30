@@ -1,0 +1,6 @@
+Tech Stacks Used-React+Nextjs,Convex(for real-time data),Clerk(for authentication),Stream(for video calls),Shadcn(for UI components)
+using shadcn for ui components
+USING CLERK FOR AUTHENTICATION
+WebHooks-Automated messages that are sent when something happens
+Convex for real-time database
+Stream for video calls
